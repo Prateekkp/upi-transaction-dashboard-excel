@@ -50,11 +50,6 @@ An interactive Microsoft Excel dashboard analysing **502,887 UPI transactions fr
 - How are transactions distributed across different statuses?
 - Which geographic regions show significant differences in transaction value?
 
-## How to Use
-
-1. Download the Excel workbook from the [Releases](../../releases) section.
-2. Open it in Microsoft Excel Desktop.
-3. Use the interactive slicers to explore transaction performance across different segments.
 
 ## Future Improvements
 
